@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/arcana-logo.png" alt="Arcana" width=500
+  <img src="./assets/logo.png" alt="Arcana" width=500
 </div>
 
 # Arcana
