@@ -22,7 +22,7 @@ Add `arcana` and `bumpalo` to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-arcana = { git = "[https://github.com/](https://github.com/)<your-username>/arcana" }
+arcana = { git = "[https://github.com/](https://github.com/)Vanitas20/arcana" }
 bumpalo = "3"
 ```
 
